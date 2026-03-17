@@ -1,0 +1,88 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Untitled Document</title>
+<script type="text/javascript">
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+</script>
+<style type="text/css">
+body {
+    background-color: #A5B99B;
+}
+</style>
+</head>
+
+<center><body onLoad="MM_preloadImages('Images/Home 2.png','Images/About Us 2.png','Images/Products 2.png','Images/Contact Us 2.png','Images/Mobile plans 2.png','Images/Accessories 2.png','Images/real banner.png')">
+<table width="1200" border="1" cellpadding="0">
+  <tbody>
+    <tr>
+      <td colspan="6"><a href="#" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('contact banner','','Images/real banner.png',1)"><img src="Images/real banner.png" alt="" width="1196" height="200" id="contact banner"></a></td>
+    </tr>
+    <tr>
+      <td><a href="Index.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image1','','Images/Home 2.png',1)"><img src="Images/Home 1.png" alt="" width="106" height="49" id="Image1"></a></td>
+      <td><a href="About Us.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image2','','Images/About Us 2.png',1)"><img src="Images/About Us 1.png" alt="" width="139" height="49" id="Image2"></a></td>
+      <td><a href="Products.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image3','','Images/Products 2.png',1)"><img src="Images/Products 1.png" alt="" width="144" height="48" id="Image3"></a></td>
+      <td><a href="Contact Us.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image4','','Images/Contact Us 2.png',1)"><img src="Images/Contact us 1.png" alt="" width="147" height="49" id="Image4"></a></td>
+      <td><a href="Mobile Plans.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image5','','Images/Mobile plans 2.png',1)"><img src="Images/Mobile plans 1.png" alt="" width="194" height="49" id="Image5"></a></td>
+      <td><a href="Accessories.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image6','','Images/Accessories 2.png',1)"><img src="Images/Accessories 1.png" alt="" width="182" height="49" id="Image6"></a></td>
+    </tr>
+    <tr>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
+<p>CONTACT PAGE</p>
+<form id="form1" name="form1" method="post">
+  <p>
+    <label for="textfield">First Name:</label>
+    <input type="text" name="textfield" id="textfield">
+    <label for="textfield2"> Last Name:</label>
+    <input type="text" name="textfield2" id="textfield2">
+    <label for="textfield3"><br>
+      <br>
+      <br>
+      Number:</label>
+    <input type="text" name="textfield3" id="textfield3">
+  </p>
+  <p>&nbsp;</p>
+  <p>
+    <label for="textfield5"> Email:</label>
+     <input type="text" name="textfield5" id="textfield5">
+    <label for="textfield4">  <br>
+      <br>
+      <br>
+      <br>
+      Message:</label>
+    <input name="textfield4" type="text" id="textfield4" size="50">
+</p>
+</form>
+<p>&nbsp;</p>
+</body>
+</center>
+</html>
